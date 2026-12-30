@@ -1,8 +1,4 @@
-# Detecco_de_Fraude
-
 # Detecção de Fraude em Transações de Cartão de Crédito
-
-Notebook em Python (desenvolvido para Google Colab) que carrega a base `creditcard.csv` diretamente via URL, trata o desbalanceamento extremo, treina e compara modelos de classificação, ajusta o limiar de decisão e explica as previsões com SHAP[cite: 1, 2, 3].
 
 ## 1. O Problema e Por Que o Desbalanceamento Muda a Avaliação
 A base de transações reais de cartão de crédito apresenta um desbalanceamento severo: cerca de **99,8%** das operações são normais (`Class = 0`) e apenas **0,17%** são fraudes (`Class = 1`), com variáveis anonimizadas por PCA (`V1`–`V28`), além de `Time` e `Amount`[cite: 1]. Nesse cenário, a acurácia engana — um modelo trivial que marque tudo como legítimo acerta quase sempre, mas não detecta fraudes[cite: 1]. Por isso, a avaliação prioriza a classe de fraude com:
